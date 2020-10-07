@@ -1,1 +1,1 @@
-[Registry Settings / Policies](Registry Settings)
+[[Registry Settings / Policies|Registry Settings]]
