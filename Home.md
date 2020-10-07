@@ -1,6 +1,12 @@
 ![Make Me Admin UI](images/makemeadminui-230.png)
 
-[[Registry Settings / Policies|Registry Settings]]
+Make Me Admin is a simple, open-source application for Windows that allows standard user accounts to be elevated to administrator-level, on a temporary basis.
+
+You can download installers for the latest version, 2.3, from [the GitHub repository](https://github.com/pseymour/MakeMeAdmin/tree/v2.3-fr/Installers "Make Me Admin 2.3 installers").
+
+[[How It Works|How It Works]] - The basic operation of Make Me Admin, from a user perspective.
+
+[[Registry Settings / Policies|Registry Settings]] - The various settings you can use to control Make Me Admin's behavior.
 
 [[syslog Configuration|syslog Configuration]] - Configuration settings specific to syslog servers.
 
