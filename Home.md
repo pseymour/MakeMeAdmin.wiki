@@ -1,1 +1,1 @@
-Welcome to the MakeMeAdmin wiki!
+[Registry Settings / Policies](Registry Settings)
