@@ -27,4 +27,5 @@ To enforce settings, you should use the Group Policy templates, which are locate
 
 <sup>1</sup> : Create a separate `REG_SZ` value for each user or group. The name of the registry value will be the SID or name of the user or group, and the value will be the desired timeout, in minutes.
 
-<sup>2</sup> : Names of users or groups should be in the format DOMAIN\Name. User principal names (e.g., user@<span></span>domain.com) will not work.
+<sup>2</sup> : Names of users or groups should be in the format `DOMAIN\Name`. User principal names (e.g., user@<span></span>domain.com) will not work.  
+**NOTE:** If you are using local groups, `DOMAIN` should be either a single dot (`.`), the name of the computer (not recommended), or `%COMPUTERNAME%`.
