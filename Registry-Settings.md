@@ -19,11 +19,22 @@ To enforce settings, you should use the Group Policy templates, which are locate
 | Remote Denied Entities              | *empty*   | `REG_MULTI_SZ`       | List of SIDs or names<sup>2</sup> for users or groups that are not allowed to obtain administrator rights from a remote computer. Denials take precedence over allowed entities. |
 | syslog servers                      | *empty*   | `REG_MULTI_SZ`       | See the [Syslog Configuration](syslog-configuration.md) page for a detailed explanation. |
 | Timeout Overrides                   | *empty*   | `REG_SZ`<sup>1</sup> | Specifies different timeout values for users or groups. For example, you can allow your help desk 60 minutes while allowing everyone else 15 minutes. The highest timeout value that applies to a given user wins. |
+| Renewals Allowed                    | 0         | `REG_DWORD`          | |
 | Admin Rights Timeout                | 10        | `REG_DWORD`          | The default number of minutes that the user will be added to the Administrators group. |
+| Log Off After Expiration            |           | `REG_DWORD`          | |
+| Log Off Message                     |           | `REG_MULTI_SZ`       | |
 | Remove Admin Rights On Logout       | false (0) | `REG_DWORD`          | Specifies whether to remove administrator rights if a user logs off of their Windows session. |
 | Override Removal By Outside Process | false (0) | `REG_DWORD`          | Specifies whether to re-add a user to the Administrators group, if they are removed by another process, e.g., a Group Policy refresh. |
+| Require Authentication For Privileges  | false (0)      | `REG_DWORD`          | |
 | Allow Remote Requests               | false (0) | `REG_DWORD`          | Specifies whether to allow requests for administrator rights from remote computers. |
 | End Remote Sessions Upon Expiration | true (1)  | `REG_DWORD`          | Specifies whether remote sessions are terminated when the user’s administrator rights expire. |
+| Close Application Upon Expiration            |  true (1)         | `REG_DWORD`          | |
+| Prompt For Reason            |           | `REG_DWORD`          | |
+| Allow Free-Form Reason            |           | `REG_DWORD`          | |
+| Canned Reasons            |           | `REG_MULTI_SZ`          | |
+| Log Elevated Processes            |           | `REG_DWORD`          | |
+| Maximum Reason Length            |           | `REG_DWORD`          | |
+| TCP Service Port            |           | `REG_DWORD`          | |
 
 <sup>1</sup> : Create a separate `REG_SZ` value for each user or group. The name of the registry value will be the SID or name of the user or group, and the value will be the desired timeout, in minutes.
 
