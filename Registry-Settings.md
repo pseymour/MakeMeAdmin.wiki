@@ -41,6 +41,8 @@ To enforce settings, you should use the Group Policy templates, which are locate
 <sup>2</sup> : Names of users or groups should be in the format `DOMAIN\Name`. User principal names (e.g., user@<span></span>domain.com) will not work.  
 **NOTE:** If you are using local groups, `DOMAIN` should be either a single dot (`.`), the name of the computer (not recommended), or `%COMPUTERNAME%`.
 
+**NOTE:** If you are going to use a name, the group needs to be either local (so its name can be resolved always) or the device needs an Active Directory connection. If the device will be disconnected sometimes, use the group's SID, which will always be available, even if the device is disconnected from the network.
+
 <sup>3</sup> : Possible values are None (0), Optional (1), and Required (2).
 
 <sup>4</sup> : Possible values are Never (0), OnlyWhenAdmin (1), and Always (2).

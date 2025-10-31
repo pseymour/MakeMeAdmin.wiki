@@ -2,7 +2,7 @@
 
 The user launches the Make Me Admin application. If they are authorized to obtain administrator rights, and they are not already an administrator, the “Grant Me Administrator Rights” button is enabled.
 
-![Make Me Admin UI](images/makemeadminui-230.png)
+![Make Me Admin UI](images/makemeadminui-240.png)
 
 When the user clicks the Grant button, a service, running in the background, adds the user to the Administrators group. The user application notifies the user, and it minimizes to the notification area.
 

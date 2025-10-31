@@ -1,6 +1,6 @@
-![Make Me Admin UI](images/makemeadminui-230.png)
+![Make Me Admin UI](images/makemeadminui-240.png)
 
-Make Me Admin is a simple, open-source application for Windows that allows standard user accounts to be elevated to administrator-level, on a temporary basis.
+Make Me Admin is a simple application for Windows that allows standard user accounts to be elevated to administrator-level, on a temporary basis.
 
 [[How It Works|How It Works]] - The basic operation of Make Me Admin, from a user perspective.
 
@@ -11,7 +11,5 @@ Make Me Admin is a simple, open-source application for Windows that allows stand
 [[User Account Control settings|UAC Settings]] - UAC settings required for Make Me Admin.
 
 [[Build Environment]]
-
-If you prefer Chocolatey, teknowledgist has created a [package](https://chocolatey.org/packages/makemeadmin/2.3 "Chocolatey package for Make Me Admin 2.3") for Make Me Admin 2.3.
 
 ![GPLv3 logo](images/gplv3-127x51.png) Make Me Admin is released under the GNU General Public License, version 3.
